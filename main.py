@@ -17,6 +17,6 @@ if(computer==you):
     print("draw")
     
 if((computer-you)==-2 or (computer-you)==1):
-    print("you won")
+    print("you won the game")
 else:
-    print("you lose")
+    print("you lose the game")
